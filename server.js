@@ -13,7 +13,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 // ---------------------------------------------------------------------------
 const PORT = Number(process.env.PORT || 3000);
 const ROUND_SECONDS = Math.max(30, Math.min(600, Number(process.env.ROUND_SECONDS || 180)));
-const ROTATION_MINUTES = Math.max(5, Math.min(1440, Number(process.env.ROTATION_MINUTES || 3)));
+const ROTATION_MINUTES = Math.max(1, Math.min(1440, Number(process.env.ROTATION_MINUTES || 4)));
 const TOPIC_ID_OVERRIDE = (process.env.TOPIC_ID_OVERRIDE || '').trim();
 const NIGHT_WINDOW_START_WAT = Number(process.env.NIGHT_WINDOW_START_WAT ?? 21);
 const NIGHT_WINDOW_END_WAT = Number(process.env.NIGHT_WINDOW_END_WAT ?? 23);
