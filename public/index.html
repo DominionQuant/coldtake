@@ -1067,6 +1067,46 @@
       flex-direction: column;
       gap: 6px;
     }
+    /* Hide inactive views so Arena never stacks under Gate */
+.view:not(.active),
+#viewArena:not(.active),
+#viewReceipt:not(.active) {
+  display: none !important;
+}
+
+.view.active {
+  display: flex !important;
+}
+
+/* Keep the coldtake header anchored at the top on mobile */
+@media (max-width: 600px) {
+  html, body {
+    display: block !important;
+    height: auto !important;
+    min-height: 100dvh !important;
+    overflow-y: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .app,
+  .view.active {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 100dvh !important;
+    padding: 12px !important;
+  }
+
+  .topbar {
+    display: flex !important;
+    position: relative !important;
+    top: 0 !important;
+    margin: 0 0 14px 0 !important;
+    width: 100% !important;
+    z-index: 20 !important;
+  }
+}
   </style>
 </head>
 <body data-view="gate">
