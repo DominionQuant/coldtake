@@ -644,6 +644,7 @@
       color: rgba(245,245,247,0.82);
       display: -webkit-box;
       -webkit-line-clamp: 2;
+      line-clamp: 2;
       -webkit-box-orient: vertical;
       overflow: hidden;
     }
@@ -1404,7 +1405,7 @@
         if (diffSec >= 3600) {
           const h = Math.floor(diffSec / 3600);
           const m = Math.floor((diffSec % 3600) / 60);
-          return `rotates in ${h}h ${m}m`;
+          return `${h}h ${m}m`;
         }
         const m = Math.floor(diffSec / 60);
         const s = diffSec % 60;

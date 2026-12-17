@@ -126,7 +126,7 @@ function getActiveTopicInfo(nowMs = Date.now()) {
     topicVotes = { agree: 0, disagree: 0 };
   }
 
-  return { topic, nextRotationAt };
+  return { topic, nextRotationAt, serverNow: nowMs };
 }
 
 function getSplitStats() {
