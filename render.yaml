@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: coldtake-api
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "26"
+      - key: ROUND_SECONDS
+        value: "180"
+      - key: ROTATION_MINUTES
+        value: "30"
+      - key: ENFORCE_NIGHT_WINDOW
+        value: "false"
+      - key: NIGHT_WINDOW_START_WAT
+        value: "21"
+      - key: NIGHT_WINDOW_END_WAT
+        value: "23"
+      - key: CORS_ORIGIN
+        sync: false
+      - key: ADMIN_TOKEN
+        generateValue: true

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "btc-quantum",
+    "sector": "crypto",
+    "sectorLabel": "Crypto & DeFi",
+    "claim": "Quantum risk means Bitcoin should hard-fork sooner, not later."
+  },
+  {
+    "id": "var-football",
+    "sector": "sports",
+    "sectorLabel": "Sports",
+    "claim": "VAR ruined football, even when the call is right."
+  },
+  {
+    "id": "vibe-coding",
+    "sector": "engineering",
+    "sectorLabel": "Engineering & Tech",
+    "claim": "Vibe coding creates more technical debt than actual speed."
+  },
+  {
+    "id": "dating-apps",
+    "sector": "people",
+    "sectorLabel": "Communication & People",
+    "claim": "Dating apps ruined relationships through the illusion of choice."
+  },
+  {
+    "id": "btc-cycle",
+    "sector": "crypto",
+    "sectorLabel": "Crypto & DeFi",
+    "claim": "Bitcoin under $50k proves the four-year cycle broke."
+  },
+  {
+    "id": "peak-vs-longevity",
+    "sector": "sports",
+    "sectorLabel": "Sports",
+    "claim": "Peak dominance beats career longevity in every GOAT debate."
+  },
+  {
+    "id": "juniors-ai",
+    "sector": "engineering",
+    "sectorLabel": "Engineering & Tech",
+    "claim": "Juniors shouldn't use AI coding tools their first year."
+  },
+  {
+    "id": "ghosting-early",
+    "sector": "people",
+    "sectorLabel": "Communication & People",
+    "claim": "Ghosting early is kinder than writing a rejection essay."
+  },
+  {
+    "id": "agent-keys",
+    "sector": "crypto",
+    "sectorLabel": "Crypto & DeFi",
+    "claim": "Giving AI agents unrestricted wallet keys begs for exploits."
+  },
+  {
+    "id": "messi-ronaldo",
+    "sector": "sports",
+    "sectorLabel": "Sports",
+    "claim": "Winning the World Cup ended the Messi vs. Ronaldo debate."
+  },
+  {
+    "id": "cs-degree-2026",
+    "sector": "engineering",
+    "sectorLabel": "Engineering & Tech",
+    "claim": "A computer science degree still pays off in 2026."
+  },
+  {
+    "id": "ai-apology",
+    "sector": "people",
+    "sectorLabel": "Communication & People",
+    "claim": "Using AI to draft a real apology makes it fake."
+  },
+  {
+    "id": "multisig-defi",
+    "sector": "crypto",
+    "sectorLabel": "Crypto & DeFi",
+    "claim": "DeFi protocols controlled by multisigs aren't actually decentralized."
+  },
+  {
+    "id": "tanking-picks",
+    "sector": "sports",
+    "sectorLabel": "Sports",
+    "claim": "Teams tanking deliberately for draft picks should lose them."
+  },
+  {
+    "id": "ai-prod-write",
+    "sector": "engineering",
+    "sectorLabel": "Engineering & Tech",
+    "claim": "AI agents shouldn't have write access to production systems."
+  },
+  {
+    "id": "no-phone-calls",
+    "sector": "people",
+    "sectorLabel": "Communication & People",
+    "claim": "Refusing phone calls to only text is quietly inconsiderate."
+  },
+  {
+    "id": "altcoins-attention",
+    "sector": "crypto",
+    "sectorLabel": "Crypto & DeFi",
+    "claim": "Most altcoins are leveraged attention games, not real tech."
+  },
+  {
+    "id": "football-shot-clock",
+    "sector": "sports",
+    "sectorLabel": "Sports",
+    "claim": "Football needs a shot clock to stop boring possession."
+  },
+  {
+    "id": "engineers-no-ai",
+    "sector": "engineering",
+    "sectorLabel": "Engineering & Tech",
+    "claim": "Engineers who ignore AI tools are already obsolete."
+  },
+  {
+    "id": "read-receipts",
+    "sector": "people",
+    "sectorLabel": "Communication & People",
+    "claim": "Keeping read receipts turned off is just emotional avoidance."
+  },
+  {
+    "id": "viral-coin",
+    "sector": "crypto",
+    "sectorLabel": "Crypto & DeFi",
+    "claim": "Launching a coin after going viral is smart, not grifting."
+  },
+  {
+    "id": "sports-analytics",
+    "sector": "sports",
+    "sectorLabel": "Sports",
+    "claim": "Heavy analytics made pro sports worse to actually watch."
+  },
+  {
+    "id": "readable-code",
+    "sector": "engineering",
+    "sectorLabel": "Engineering & Tech",
+    "claim": "Clean human-readable code matters less once AI reads it."
+  },
+  {
+    "id": "brutal-honesty",
+    "sector": "people",
+    "sectorLabel": "Communication & People",
+    "claim": "Brutal honesty is usually just laziness disguised as character."
+  }
+]
