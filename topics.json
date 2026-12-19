@@ -142,5 +142,16 @@
     "sector": "people",
     "sectorLabel": "Communication & People",
     "claim": "Brutal honesty is usually just laziness disguised as character."
+  },
+  {
+    "id": "some-previous-id",
+    "claim": "some previous claim",
+    "sector": "wildcard"
+  },
+  {
+    "id": "dec-21",
+    "claim": "infant circumcision should be banned",
+    "sector": "community"
   }
+
 ]
